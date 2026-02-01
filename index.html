@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio - Web Developer & Designer">
+    <title>My Portfolio | Web Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+
+    
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Portfolio</a>
+            <!-- Mobile Controls: Theme Toggle + Hamburger Menu -->
+            <div class="navbar-mobile-controls">
+                <button class="theme-toggle theme-toggle-mobile" id="themeToggleMobile" aria-label="Toggle theme">
+                    <i class="bi bi-moon-fill"></i>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobby-future">Hobby</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="theme-toggle theme-toggle-desktop" id="themeToggle" aria-label="Toggle theme">
+                            <i class="bi bi-moon-fill"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="coding-bg">
+            <span style="left: 10%; animation-delay: 0s;">&lt;div&gt;</span>
+            <span style="left: 20%; animation-delay: -5s;">{ coding }</span>
+            <span style="left: 30%; animation-delay: -10s;">function()</span>
+            <span style="left: 45%; animation-delay: -2s;">document.querySelector(".container");</span>
+            <span style="left: 55%; animation-delay: -7s;">&lt;p&gt;</span>
+            <span style="left: 65%; animation-delay: -12s;">class="active"</span>
+            <span style="left: 75%; animation-delay: -4s;">&lt;section&gt;</span>
+            <span style="left: 85%; animation-delay: -9s;">const hero = true;</span>
+            <span style="left: 95%; animation-delay: -1s;">#header</span>
+        </div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-2 order-lg-1 hero-content" data-aos="fade-right">
+                    <p class="hero-subtitle">Welcome to my world</p>
+                    <h1 class="hero-title">Hi, I'm <span>Ali Raza</span></h1>
+                    <p class="hero-text">Front-End Web Developer specializing in building responsive, user-friendly websites using HTML,
+                         CSS, and JavaScript. Focused on writing clean,
+                         maintainable code and delivering efficient web solutions.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary-custom">View Projects</a>
+                        <a href="#contact" class="btn btn-outline-custom">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="200">
+                    <div class="hero-photo-wrapper">
+                        <!-- Replace 'your-hero-photo.jpg' with your actual photo -->
+                        <img src="assets/img/Gemini_Generated_Image_foixitfoixitfoix.png" alt="Profile Photo" class="hero-photo"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hero-photo-placeholder" style="display: none;">
+                            <i class="bi bi-person-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+   <section id="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About <span>Me</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Get to know me better</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="about-card text-center">
+                        <!-- Replace 'your-photo.jpg' with your actual photo path -->
+                        <img src="assets/img/1757479806491.jpg" alt="Profile Photo" class="about-img mx-auto"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="about-img bg-secondary align-items-center justify-content-center mx-auto"
+                            style="display: none;">
+                            <i class="bi bi-person-fill" style="font-size: 4rem; color: var(--accent-primary);"></i>
+                        </div>
+                        <h3 class="mb-4">Personal Information</h3>
+                        <div class="code-container" data-aos="zoom-in">
+                            <div>
+                                <span class="code-id">#about-info</span> <span class="code-brace">{</span>
+                            </div>
+                            <div>
+                                <span class="code-key">name</span><span class="code-colon">:</span>
+                                <span class="code-val-str">"Ali Raza"</span><span class="code-semicolon">;</span>
+                            </div>
+                            <div>
+                                <span class="code-key">age</span><span class="code-colon">:</span>
+                                <span class="code-val-num">17</span><span class="code-semicolon">;</span>
+                            </div>
+                            <div>
+                                <span class="code-key">skill</span><span class="code-colon">:</span>
+                                <span class="code-val-const">Frontend-Web-Developer</span><span
+                                    class="code-semicolon">;</span>
+                            </div>
+                            <div>
+                                <span class="code-key">Experience</span><span class="code-colon">:</span>
+                                <span class="code-val-str">"2 Year"</span><span
+                                    class="code-semicolon">;</span>
+                            </div>
+                            <div>
+                                <span class="code-brace">}</span>
+                            </div>
+                        </div>
+                        <p class="about-text mt-4">I am a Front-End Web Developer skilled in HTML, CSS, and JavaScript, creating responsive and interactive websites.
+                            I enjoy turning design ideas into functional web pages that provide a smooth user experience.
+                            I am constantly learning new technologies to improve my web development skills.
+                            In the future, I plan to expand my knowledge into Data Science and machine learning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My <span>Education</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Academic journey and qualifications</p>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-card">
+                        <span class="education-year">2022 - 2024</span>
+                        <h4 class="education-degree">Matric Science(Computer)</h4>
+                        <p class="education-institute"><i class="bi bi-geo-alt me-2"></i>Govt High School Notak</p>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="education-card">
+                        <span class="education-year">Sep-2024 - Continue</span>
+                        <h4 class="education-degree">DAE Computer Information Technology</h4>
+                        <p class="education-institute"><i class="bi bi-geo-alt me-2"></i>GCT Bhakkar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My <span>Skills</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Technologies I work with</p>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-html skill-icon"></i>
+                        <h5 class="skill-name">HTML5</h5>
+                        <div class="skill-percent"><span>80%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="150">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-css skill-icon"></i>
+                        <h5 class="skill-name">CSS3</h5>
+                        <div class="skill-percent"><span>73%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 73%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-js skill-icon"></i>
+                        <h5 class="skill-name">JavaScript</h5>
+                        <div class="skill-percent"><span>85%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="250">
+                    <div class="skill-card">
+                        <i class="bi bi-bootstrap-fill skill-icon"></i>
+                        <h5 class="skill-name">Bootstrap</h5>
+                        <div class="skill-percent"><span>72%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 72%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-card">
+                        <i class="bi bi-git skill-icon"></i>
+                        <h5 class="skill-name">Git & Github</h5>
+                        <div class="skill-percent"><span>80%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="350">
+                    <div class="skill-card">
+                        <i class="bi bi-palette-fill skill-icon"></i>
+                        <h5 class="skill-name">Figma</h5>
+                        <div class="skill-percent"><span>45%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 45%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="skill-card">
+                        <i class="bi bi-database-fill skill-icon"></i>
+                        <h5 class="skill-name">SQL</h5>
+                        <div class="skill-percent"><span>58%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 58%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3" data-aos="fade-up" data-aos-delay="450">
+                    <div class="skill-card">
+                        <i class="bi bi-braces skill-icon"></i>
+                        <h5 class="skill-name">C++</h5>
+                        <div class="skill-percent"><span>60%</span></div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My <span>Projects</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Some of my recent work</p>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-img"><i class="bi bi-laptop"></i></div>
+                        <div class="project-content">
+                            <h5 class="project-title">College Managment System</h5>
+                            <p class="project-desc">A modern College Managment System Front-end.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Ali-developer-12/College_MGM_System" target="blank"><i class="bi bi-github me-1"></i>GitHub</a>
+                                <a href="https://gct-bhakkar-mgm-system.netlify.app/" target="blank">f<i class="bi bi-box-arrow-up-right me-1"></i>Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-img"><i class="bi bi-phone"></i></div>
+                        <div class="project-content">
+                            <h5 class="project-title">Task Manager App</h5>
+                            <p class="project-desc">A productivity app for managing tasks with drag-and-drop,
+                                categories, and deadline reminders.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="bi bi-github me-1"></i>GitHub</a>
+                                <a href="#"><i class="bi bi-box-arrow-up-right me-1"></i>Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card">
+                        <div class="project-img"><i class="bi bi-controller"></i></div>
+                        <div class="project-content">
+                            <h5 class="project-title">Tic Tac Toe Game</h5>
+                            <p class="project-desc">This game allows two players to play turn by turn with an interactive and responsive design.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/Ali-developer-12/Tic-Tac-Toe-Game" target="blank"><i class="bi bi-github me-1"></i>GitHub</a>
+                                <a href="https://ali-developer-12.github.io/Tic-Tac-Toe-Game/" target="blank"><i class="bi bi-box-arrow-up-right me-1"></i>Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobby & Future Skills Section -->
+    <section class="hobby-future" id="hobby-future">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Hobby & <span>Future Goals</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">What I enjoy and aspire to learn</p>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+                    <div class="hobby-future-card">
+                        <i class="bi bi-controller hobby-icon"></i>
+                        <h4 class="hobby-title">My Favourite Hobby</h4>
+                        <p class="hobby-text"><ul>
+                            <li>Strong Hold Crusader Game</li>
+                            <li>Cricket</li>
+                            <li>Chess</li>
+                        </ul></p>
+                    </div>
+                </div>
+                <div class="col-lg-2 d-none d-lg-flex align-items-center justify-content-center">
+                    <div class="vertical-divider" data-aos="fade-up" data-aos-delay="300"></div>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left" data-aos-delay="200">
+                    <div class="hobby-future-card">
+                        <i class="bi bi-rocket-takeoff hobby-icon"></i>
+                        <h4 class="hobby-title">Future Skills I Want to Learn</h4>
+                        <div class="mt-3">
+                            <span class="future-skill-badge">Full Stack Web Development</span>
+                            <span class="future-skill-badge">Block Chain</span>
+                            <span class="future-skill-badge">Data Science</span>
+                            <span class="future-skill-badge">AI Engineering</span>
+                            <span class="future-skill-badge">AWS</span>
+                            <span class="future-skill-badge">Docker</span>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In <span>Touch</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Let's work together</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="Ali Raza" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Your Email</label>
+                                    <input type="email" class="form-control" id="email" placeholder="aliraza@example.com"
+                                        required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Your Message</label>
+                                    <textarea class="form-control" id="message" rows="5"
+                                        placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-primary-custom px-5">
+                                        <i class="bi bi-send me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <!-- Footer Top -->
+            <div class="footer-top">
+                <div class="row g-4">
+                    <!-- About Column -->
+                    <div class="col-lg-4 col-md-6">
+                        <h3 class="footer-brand">Portfolio</h3>
+                        <p class="footer-text">A passionate Web Developer & Designer dedicated to creating beautiful,
+                            functional, and user-friendly digital experiences. Let's build something amazing together!
+                        </p>
+                        <div class="social-links">
+                            <a href="https://github.com/Ali-developer-12" target="blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="https://x.com/dev_aliraza" target="_blank" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                            <a href="https://www.instagram.com/ali.raza3401/" target="blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                    <!-- Quick Links Column -->
+                    <div class="col-lg-2 col-md-6">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#hero"><i class="bi bi-chevron-right"></i>Home</a></li>
+                            <li><a href="#about"><i class="bi bi-chevron-right"></i>About</a></li>
+                            <li><a href="#skills"><i class="bi bi-chevron-right"></i>Skills</a></li>
+                            <li><a href="#projects"><i class="bi bi-chevron-right"></i>Projects</a></li>
+                            <li><a href="#contact"><i class="bi bi-chevron-right"></i>Contact</a></li>
+                        </ul>
+                    </div>
+                    <!-- Services Column -->
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="bi bi-chevron-right"></i>Frontend Web Development</a></li>
+                            <li><a href="#"><i class="bi bi-chevron-right"></i>Version control</a></li>
+                            <li><a href="#"><i class="bi bi-chevron-right"></i>Responsive Design</a></li>
+                            <li><a href="#"><i class="bi bi-chevron-right"></i>Problem Solver</a></li>
+                        </ul>
+                    </div>
+                    <!-- Contact Column -->
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="footer-title">Contact Info</h4>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Bhakkar, Pakistan</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <a href="mailto:your.email@example.com">aliraza.dev.crusader@gmail.com</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-phone-fill"></i>
+                            <a href="tel:+1234567890">+923 417449374</a>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="bi bi-clock-fill"></i>
+                            <span>24/7</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 <a href="#hero">Ali Raza</a>. All Rights Reserved. Crafted with <i
+                        class="bi bi-heart-fill" style="color: #ef4444;"></i></p>
+                <a href="#hero" class="back-to-top">
+                    Back to Top <i class="bi bi-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
