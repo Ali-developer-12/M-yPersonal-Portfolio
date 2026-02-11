@@ -1,29 +1,9 @@
 AOS.init({ duration: 800, once: true, offset: 100 });
 
-const themeToggle = document.getElementById('themeToggle');
-const themeToggleMobile = document.getElementById('themeToggleMobile');
+// Theme handling - Force Dark Mode
 const html = document.documentElement;
-
-const savedTheme = localStorage.getItem('theme') || 'dark';
-html.setAttribute('data-theme', savedTheme);
-updateIcons(savedTheme);
-
-themeToggle.addEventListener('click', () => toggleTheme());
-themeToggleMobile.addEventListener('click', () => toggleTheme());
-
-function toggleTheme() {
-    const currentTheme = html.getAttribute('data-theme');
-    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-    html.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
-    updateIcons(newTheme);
-}
-
-function updateIcons(theme) {
-    const iconClass = theme === 'dark' ? 'bi bi-moon-fill' : 'bi bi-sun-fill';
-    themeToggle.querySelector('i').className = iconClass;
-    themeToggleMobile.querySelector('i').className = iconClass;
-}
+html.setAttribute('data-theme', 'dark');
+localStorage.setItem('theme', 'dark');
 
 const sections = document.querySelectorAll('section');
 const navLinks = document.querySelectorAll('.nav-link');
@@ -54,11 +34,43 @@ document.getElementById('contactForm').addEventListener('submit', function (e) {
         });
 });
 
-document.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-        const navbarCollapse = document.querySelector('.navbar-collapse');
-        if (navbarCollapse.classList.contains('show')) {
-            new bootstrap.Collapse(navbarCollapse).toggle();
-        }
-    });
+// Typing Effect
+const typedTextSpan = document.querySelector(".typing-text");
+const cursorSpan = document.querySelector(".typing-cursor");
+
+const textArray = ["Web Developer", "Problem Solver", "UI/UX Designer", "Tech Enthusiast"];
+const typingDelay = 100;
+const erasingDelay = 50;
+const newTextDelay = 2000; // Delay between current and next text
+let textArrayIndex = 0;
+let charIndex = 0;
+
+function type() {
+    if (charIndex < textArray[textArrayIndex].length) {
+        if (!cursorSpan.classList.contains("typing")) cursorSpan.classList.add("typing");
+        typedTextSpan.textContent += textArray[textArrayIndex].charAt(charIndex);
+        charIndex++;
+        setTimeout(type, typingDelay);
+    } else {
+        cursorSpan.classList.remove("typing");
+        setTimeout(erase, newTextDelay);
+    }
+}
+
+function erase() {
+    if (charIndex > 0) {
+        if (!cursorSpan.classList.contains("typing")) cursorSpan.classList.add("typing");
+        typedTextSpan.textContent = textArray[textArrayIndex].substring(0, charIndex - 1);
+        charIndex--;
+        setTimeout(erase, erasingDelay);
+    } else {
+        cursorSpan.classList.remove("typing");
+        textArrayIndex++;
+        if (textArrayIndex >= textArray.length) textArrayIndex = 0;
+        setTimeout(type, typingDelay + 1100);
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    if (typedTextSpan) setTimeout(type, newTextDelay + 250);
 });
