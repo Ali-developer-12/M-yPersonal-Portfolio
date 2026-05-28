@@ -708,6 +708,47 @@ section {
     margin-left: auto;
 }
 
+/* Skills Category Tabs */
+.skills-tabs-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3.5rem;
+}
+
+.skills-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skills-tab-btn i {
+    font-size: 1.1rem;
+}
+
+/* Animations for tab switching */
+@keyframes skillFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.skill-fade-in {
+    animation: skillFadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
 /* Projects Section */
 /* Projects Section */
 .project-card {
