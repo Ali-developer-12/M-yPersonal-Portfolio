@@ -37,7 +37,7 @@ function Education() {
               <p className="education-desc">
                 Currently specializing in advanced computing technologies, including programming, database
                 management, and networking. Gaining hands-on experience by building real-world web
-                applications and software solutions.
+                applications.
               </p>
             </div>
           </div>
